@@ -1,0 +1,21 @@
+fastapi
+fastapi-users[sqlalchemy]
+uvicorn[standard]
+psycopg2-binary
+sqlmodel
+alembic
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+pydantic-settings
+pinecone-client
+google-generativeai 
+python-dotenv
+email-validator
+
+# Testing dependencies
+pytest
+pytest-asyncio
+httpx
+pytest-mock
+aiosqlite
